@@ -1,2 +1,2 @@
 # posts
-Sou um desenvolvedor de software que adora dar vida a ideias. Seja com C++, Python ou PHP, gosto de criar de forma inteligente
+> "A simplicidade é o último grau da sofisticação." – Leonardo da Vinci
